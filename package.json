@@ -20,7 +20,7 @@
     "@types/react-dom": "^18.3.7",
     "@vercel/routing-utils": "^6.0.1",
     "alpinejs": "^3.14.9",
-    "astro": "^5.18.0",
+    "astro": "^7.1.0",
     "astro-cli": "^0.0.7",
     "eslint": "^9.27.0",
     "framer-motion": "^12.34.3",
