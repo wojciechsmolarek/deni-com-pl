@@ -3,11 +3,15 @@ import MainLayout from '../layouts/main-layout.astro';
 import StructuredData from '../components/structured-data.astro';
 import PageBanner from '../components/page-banner.astro';
 
-// Content sections data for better maintainability
+export const metadata = {
+  title: "Polityka prywatności - DENI Danuta Smolarek",
+  description: "Polityka prywatności DENI Danuta Smolarek. Wszystkie informacje dotyczące przetwarzania danych osobowych, celów przetwarzania, podstawy prawnej oraz praw użytkowników.",
+};
+
 const privacySections = [
   {
     title: "1. Informacje ogólne",
-    content: `Niniejsza Polityka Prywatności określa zasady przetwarzania danych osobowych użytkowników strony internetowej www.wusp-jarocin.pl (dalej jako "Strona"). Właścicielem Strony jest Wytwórczo Usługowa Spółdzielnia Pracy Jarocin z siedzibą przy ul. Wojska Polskiego 47, 63-200 Jarocin.`
+    content: `Niniejsza Polityka Prywatności określa zasady przetwarzania danych osobowych użytkowników strony internetowej https://deni.com.pl (dalej jako "Strona"). Administratorem danych osobowych jest DENI Danuta Smolarek z siedzibą przy ul. Wojska Polskiego 47, 63-200 Jarocin, NIP: 6171201286.`
   },
   {
     title: "2. Jakie dane osobowe zbieramy",
@@ -24,9 +28,9 @@ const privacySections = [
     content: "Dane osobowe użytkowników są przetwarzane w następujących celach:",
     list: [
       "Odpowiedzi na zapytania przesłane za pośrednictwem formularzy kontaktowych",
-      "Realizacji usług oferowanych przez właściciela Strony",
+      "Realizacji usług oferowanych przez DENI Danuta Smolarek",
       "Prowadzenia komunikacji z użytkownikami",
-      "Wypełnienia obowiązków prawnych ciążących na właścicielu Strony"
+      "Wypełnienia obowiązków prawnych ciążących na DENI Danuta Smolarek"
     ]
   },
   {
@@ -65,33 +69,34 @@ const privacySections = [
   },
   {
     title: "8. Bezpieczeństwo danych",
-    content: `Właściciel Strony stosuje odpowiednie środki techniczne i organizacyjne w celu zapewnienia bezpieczeństwa danych osobowych oraz ochrony ich przed nieuprawnionym dostępem, utratą czy zniszczeniem.`
+    content: `DENI Danuta Smolarek stosuje odpowiednie środki techniczne i organizacyjne w celu zapewnienia bezpieczeństwa danych osobowych oraz ochrony ich przed nieuprawnionym dostępem, utratą czy zniszczeniem.`
   },
   {
     title: "9. Zmiany w Polityce Prywatności",
-    content: `Właściciel Strony zastrzega sobie prawo do wprowadzania zmian w niniejszej Polityce Prywatności. Zmiany będą publikowane na tej stronie, a ich datę ostatniej aktualizacji można znaleźć na końcu dokumentu.`
+    content: `DENI Danuta Smolarek zastrzega sobie prawo do wprowadzania zmian w niniejszej Polityce Prywatności. Zmiany będą publikowane na tej stronie, a ich datę ostatniej aktualizacji można znaleźć na końcu dokumentu.`
   },
   {
     title: "10. Kontakt",
-    content: `W przypadku pytań dotyczących Polityki Prywatności lub przetwarzania danych osobowych, prosimy o kontakt pod adresem e-mail:`,
+    content: `W przypadku pytań dotyczących Polityki Prywatności lub przetwarzania danych osobowych, prosimy o kontakt:`,
     hasContact: true
   }
 ];
 
 // Common CSS classes
-const sectionClasses = "max-w-6xl mx-auto py-10 px-6 text-base md:text-[20px] tracking-tight text-text-gray leading-[33px]";
+const sectionClasses = "max-w-6xl mx-auto py-10 px-6 text-base md:text-[20px] tracking-tight text-text-gray leading-[28px]";
 const headingClasses = "text-3xl md:text-4xl font-dm text-primary-200 text-center mb-12";
 ---
 
 <MainLayout 
   title="Polityka prywatności" 
-  description="Polityka prywatności Wytwórczo Usługowej Spółdzielni Pracy Jarocin. Wszystkie informacje dotyczące przetwarzania danych osobowych, celów przetwarzania, podstawy prawnej oraz praw użytkowników."
+  description="Polityka prywatności DENI Danuta Smolarek. Wszystkie informacje dotyczące przetwarzania danych osobowych, celów przetwarzania, podstawy prawnej oraz praw użytkowników."
 >
+
   <!-- Structured Data -->
   <StructuredData 
     pageType="legal"
     pageTitle="Polityka prywatności"
-    pageDescription="Polityka prywatności WUSP Jarocin - informacje o przetwarzaniu danych osobowych"
+    pageDescription="Polityka prywatności DENI Danuta Smolarek - informacje o przetwarzaniu danych osobowych"
   />
 
   <PageBanner 
@@ -126,11 +131,11 @@ const headingClasses = "text-3xl md:text-4xl font-dm text-primary-200 text-cente
       
       {section.hasContact && (
         <a 
-          href="mailto:kontakt@wusp-jarocin.pl" 
+          href="mailto:biuro@deni.com.pl" 
           class="text-primary-200 underline hover:text-primary-100 transition-colors duration-200"
-          aria-label="Wyślij email na adres kontakt@wusp-jarocin.pl"
+          aria-label="Wyślij email na adres biuro@deni.com.pl"
         >
-          kontakt@wusp-jarocin.pl
+          biuro@deni.com.pl
         </a>
       )}
     </section>

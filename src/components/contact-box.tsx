@@ -15,19 +15,18 @@ const ContactInfo = () => {
                 <div
                     className="flex flex-col gap-1 text-lg font-jost tracking-tight text-text-gray-200">
                     <span className="font-semibold text-primary-200">
-                        Wytwórczo Usługowa Spółdzielnia Pracy Jarocin
+                        DENI Danuta Smolarek
                     </span>
                     <span>ul. Wojska Polskiego 47, 63-200 Jarocin</span>
-                    <span>NIP: 6170001384</span>
-                    <span>KRS: 0000146398</span>
-                    <span>REGON: 000843052</span>
+                    <span>NIP: 6171201286</span>
+                    <span>REGON: 366009374</span>
                 </div>
                 <div className="my-2 border-t border-primary-200/30"/>
                 <a
-                    href="mailto:kontakt@wusp-jarocin.pl"
+                    href="mailto:biuro@deni.com.pl"
                     className="flex items-center gap-4 text-lg font-jost tracking-tight text-text-gray-200 hover:text-primary-200 transition-colors duration-200 justify-center lg:justify-start font-semibold">
                     <Mail className="w-7 h-7 text-primary-200"/>
-                    kontakt@wusp-jarocin.pl
+                    biuro@deni.com.pl
                 </a>
                 <a
                     href="tel:+48607442592"

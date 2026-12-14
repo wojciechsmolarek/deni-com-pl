@@ -7,7 +7,7 @@ import PageBanner from '../components/page-banner.astro';
 const cookieSections = [
   {
     title: "1. Informacje ogólne",
-    content: `Niniejsza Polityka Cookies określa zasady przechowywania i uzyskiwania dostępu do informacji na urządzeniach użytkownika za pomocą plików cookies podczas korzystania ze strony internetowej www.wusp-jarocin.pl (dalej: "Strona"). Administratorem Strony jest Wytwórczo Usługowa Spółdzielnia Pracy Jarocin z siedzibą przy ul. Wojska Polskiego 47, 63-200 Jarocin.`
+    content: `Niniejsza Polityka Cookies określa zasady przechowywania i uzyskiwania dostępu do informacji na urządzeniach użytkownika za pomocą plików cookies podczas korzystania ze strony internetowej https://deni.com.pl (dalej: "Strona"). Administratorem Strony jest DENI Danuta Smolarek z siedzibą przy ul. Wojska Polskiego 47, 63-200 Jarocin.`
   },
   {
     title: "2. Czym są pliki cookies?",
@@ -47,7 +47,7 @@ const cookieSections = [
   },
   {
     title: "6. Pliki cookies podmiotów trzecich",
-    content: `Na Stronie mogą być wykorzystywane pliki cookies pochodzące od podmiotów trzecich, takich jak narzędzia analityczne (np. Google Analytics). Szczegółowe informacje na temat polityki cookies tych podmiotów znajdują się na ich stronach internetowych.`
+    content: `Na Stronie mogą być wykorzystywane pliki cookies pochodzące od podmiotów trzecich, takich jak narzędzia analityczne i marketingowe. Szczegółowe informacje na temat polityki cookies tych podmiotów znajdują się na ich stronach internetowych.`
   },
   {
     title: "7. Zmiany w Polityce Cookies",
@@ -61,19 +61,19 @@ const cookieSections = [
 ];
 
 // Common CSS classes
-const sectionClasses = "max-w-6xl mx-auto py-10 px-6 text-base md:text-[20px] tracking-tight text-text-gray leading-[33px]";
+const sectionClasses = "max-w-6xl mx-auto py-10 px-6 text-base md:text-[20px] tracking-tight text-text-gray leading-[28px]";
 const headingClasses = "text-3xl md:text-4xl font-dm text-primary-200 text-center mb-12";
 ---
 
 <MainLayout 
   title="Polityka Cookies" 
-  description="Polityka Cookies witryny Wytwórczo Usługowej Spółdzielni Pracy Jarocin. Wszystko o plikach cookies, które są wykorzystywane na naszej stronie internetowej."
+  description="Polityka Cookies DENI Danuta Smolarek. Wszystko o plikach cookies, które są wykorzystywane na naszej stronie internetowej."
 >
   <!-- Structured Data -->
   <StructuredData 
     pageType="legal"
     pageTitle="Polityka Cookies"
-    pageDescription="Polityka Cookies witryny WUSP Jarocin"
+    pageDescription="Polityka Cookies DENI Danuta Smolarek"
   />
 
   <PageBanner 
@@ -116,11 +116,11 @@ const headingClasses = "text-3xl md:text-4xl font-dm text-primary-200 text-cente
       
       {section.hasContact && (
         <a 
-          href="mailto:kontakt@wusp-jarocin.pl" 
+          href="mailto:biuro@deni.com.pl" 
           class="text-primary-200 underline hover:text-primary-100 transition-colors duration-200"
-          aria-label="Wyślij email na adres kontakt@wusp-jarocin.pl"
+          aria-label="Wyślij email na adres biuro@deni.com.pl"
         >
-          kontakt@wusp-jarocin.pl
+          biuro@deni.com.pl
         </a>
       )}
     </section>

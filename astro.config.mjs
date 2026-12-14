@@ -1,15 +1,17 @@
 import { defineConfig } from "astro/config";
-import tailwind from "@astrojs/tailwind";
+import tailwindcss from "@tailwindcss/vite";
 import react from "@astrojs/react";
 import vercel from "@astrojs/vercel";
 import sitemap from "@astrojs/sitemap";
 import jopSoftwarecookieconsent from "@jop-software/astro-cookieconsent";
 
 export default defineConfig({
-  site: 'https://wusp-jarocin.pl/',
+  site: 'https://deni.com.pl/',
   trailingSlash: 'never',
+  vite: {
+    plugins: [tailwindcss()],
+  },
   integrations: [
-    tailwind(),
     react(),
     sitemap(),
     jopSoftwarecookieconsent({

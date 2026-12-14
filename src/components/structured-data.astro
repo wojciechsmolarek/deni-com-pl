@@ -46,15 +46,16 @@ function generateBreadcrumbs(path: string) {
   }))
 }
 
-// Podstawowe dane organizacji (bez knowsAbout i hasOfferCatalog)
+// Podstawowe dane organizacji (DENI Danuta Smolarek)
 const baseOrganizationData = {
-  "@type": "Organization",
-  "name": "Wytwórczo Usługowa Spółdzielnia Pracy Jarocin",
-  "alternateName": "WUSP Jarocin",
-  "foundingDate": "1956",
-  "description": "Szwalni tapicerki meblowej z 69-letnim doświadczeniem w produkcji pokrowców, tapicerki i wyrobów tekstylnych",
+  "@type": "LocalBusiness",
+  "name": "DENI Danuta Smolarek",
+  "legalName": "\"DENI\" Danuta Smolarek",
+  "foundingDate": "2017-01-02",
+  "description": "Profesjonalna szwalnia tapicerki meblowej w Jarocinie. Od 2017 roku realizujemy zamówienia dla producentów mebli, łóżek, sof i firm z branży akustycznej.",
   "url": origin,
-  "logo": `${origin}/logo-wusp.svg`,
+  "logo": `${origin}/deni-logo.png`,
+  "image": `${origin}/deni-logo.png`,
   "address": {
     "@type": "PostalAddress",
     "streetAddress": "ul. Wojska Polskiego 47",
@@ -63,89 +64,87 @@ const baseOrganizationData = {
     "addressRegion": "Wielkopolskie",
     "addressCountry": "PL"
   },
+  "geo": {
+    "@type": "GeoCoordinates",
+    "latitude": "51.97266",
+    "longitude": "17.50256"
+  },
   "contactPoint": [
     {
       "@type": "ContactPoint",
       "telephone": "+48-607-442-592",
-      "email": "kontakt@wusp-jarocin.pl",
+      "email": "biuro@deni.com.pl",
       "contactType": "customer service",
       "areaServed": "PL",
       "availableLanguage": ["Polish"],
       "hoursAvailable": {
         "@type": "OpeningHoursSpecification",
-        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
         "opens": "08:00",
         "closes": "16:00"
       }
-    },
-    {
-      "@type": "ContactPoint",
-      "telephone": "+48-607-442-592",
-      "contactType": "sales",
-      "areaServed": "PL",
-      "availableLanguage": ["Polish"]
     }
   ],
-  "sameAs": ["https://meblejarocin.com"],
+  "vatID": "6171201286",
+  "priceRange": "$$",
   "serviceArea": {
     "@type": "Country",
     "name": "Polska"
   },
-  "award": ["Certyfikat Firma Godna Zaufania"],
-  "numberOfEmployees": {
-    "@type": "QuantitativeValue",
-    "value": 50
-  },
-  "foundingLocation": {
-    "@type": "Place",
-    "address": {
-      "@type": "PostalAddress",
-      "addressLocality": "Jarocin",
-      "addressCountry": "PL"
+  "openingHoursSpecification": [
+    {
+      "@type": "OpeningHoursSpecification",
+      "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday", "Saturday"],
+      "opens": "08:00",
+      "closes": "16:00"
     }
-  }
-}
-
-// Rozszerzone dane organizacji (z knowsAbout i hasOfferCatalog)
-const fullOrganizationData = {
-  ...baseOrganizationData,
-  "knowsAbout": [
-    "Tapicerka meblowa",
-    "Szycie pokrowców",
-    "Produkcja tapicerki",
-    "Pokrowce na głośniki",
-    "Obszywanie mebli"
   ],
   "hasOfferCatalog": {
     "@type": "OfferCatalog",
-    "name": "Usługi tapicerskie",
+    "name": "Usługi szwalni",
     "itemListElement": [
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Tapicerka meblowa na zamówienie",
-          "description": "Profesjonalne szycie tapicerki dla producentów mebli"
-        }
-      },
-      {
-        "@type": "Offer",
-        "itemOffered": {
-          "@type": "Service", 
-          "name": "Pokrowce na głośniki",
-          "description": "Stylowe pokrowce zabezpieczające sprzęt akustyczny"
+          "name": "Szycie poduszek dekoracyjnych"
         }
       },
       {
         "@type": "Offer",
         "itemOffered": {
           "@type": "Service",
-          "name": "Obszywanie elementów meblowych", 
-          "description": "Precyzyjne obszywanie zapewniające perfekcyjne wykończenie"
+          "name": "Szycie materacy"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Szycie narożników"
+        }
+      },
+      {
+        "@type": "Offer",
+        "itemOffered": {
+          "@type": "Service",
+          "name": "Tapicerka meblowa na zamówienie"
         }
       }
     ]
   }
+}
+
+// Rozszerzone dane organizacji (z knowsAbout)
+const fullOrganizationData = {
+  ...baseOrganizationData,
+  "knowsAbout": [
+    "Tapicerka meblowa",
+    "Szycie poduszek dekoracyjnych",
+    "Szycie materacy",
+    "Szycie narożników",
+    "Obszywanie mebli"
+  ]
 }
 
 // Wybierz odpowiednie dane organizacji na podstawie typu strony
@@ -167,11 +166,11 @@ const pageConfigs = {
     "@graph": [
       {
         "@type": "WebSite",
-        "name": "Wytwórczo Usługowa Spółdzielnia Pracy Jarocin",
+        "name": "DENI Danuta Smolarek",
         "url": origin,
         "publisher": {
-          "@type": "Organization",
-          "name": "Wytwórczo Usługowa Spółdzielnia Pracy Jarocin"
+          "@type": "LocalBusiness",
+          "name": "DENI Danuta Smolarek"
         }
       },
       organizationData
@@ -181,8 +180,8 @@ const pageConfigs = {
   about: {
     "@context": "https://schema.org",
     "@type": "AboutPage",
-    "name": pageTitle || "O nas - Wytwórczo Usługowa Spółdzielnia Pracy Jarocin",
-    "description": pageDescription || "Poznaj historię i wartości WUSP Jarocin - doświadczonej szwalni tapicerki meblowej",
+    "name": pageTitle || "O nas - DENI Danuta Smolarek",
+    "description": pageDescription || "Poznaj firmę DENI Danuta Smolarek - doświadczoną szwalnię tapicerki meblowej z Jarocina",
     "url": currentUrl,
     "mainEntity": organizationData
   },
@@ -190,7 +189,7 @@ const pageConfigs = {
   contact: {
     "@context": "https://schema.org",
     "@type": "ContactPage",
-    "name": pageTitle || "Kontakt - Wytwórczo Usługowa Spółdzielnia Pracy Jarocin",
+    "name": pageTitle || "Kontakt - DENI Danuta Smolarek",
     "description": pageDescription || "Skontaktuj się z nami w sprawie usług tapicerskich",
     "url": currentUrl,
     "mainEntity": organizationData
@@ -200,7 +199,7 @@ const pageConfigs = {
     "@context": "https://schema.org",
     "@type": "Service",
     "name": pageTitle || "Szycie tapicerki na zamówienie",
-    "description": pageDescription || "Profesjonalna tapicerka meblowa, pokrowce na głośniki, obszywanie elementów meblowych",
+    "description": pageDescription || "Profesjonalna tapicerka meblowa, poduszki dekoracyjne, materace, narożniki",
     "url": currentUrl,
     "provider": organizationData,
     "serviceType": "Tapicerka meblowa",
@@ -215,7 +214,7 @@ const pageConfigs = {
   gallery: {
     "@context": "https://schema.org",
     "@type": "ImageGallery",
-    "name": pageTitle || "Park maszynowy WUSP Jarocin",
+    "name": pageTitle || "Park maszynowy DENI",
     "description": pageDescription || "Galeria nowoczesnego parku maszynowego do produkcji tapicerki meblowej",
     "url": currentUrl,
     "publisher": organizationData
@@ -224,8 +223,8 @@ const pageConfigs = {
   realizations: {
     "@context": "https://schema.org",
     "@type": "CollectionPage",
-    "name": pageTitle || "Realizacje - WUSP Jarocin",
-    "description": pageDescription || "Galeria naszych realizacji tapicerki meblowej i pokrowców",
+    "name": pageTitle || "Realizacje - DENI Danuta Smolarek",
+    "description": pageDescription || "Galeria naszych realizacji tapicerki meblowej i wyrobów tekstylnych",
     "url": currentUrl,
     "mainEntity": organizationData
   },
@@ -233,8 +232,8 @@ const pageConfigs = {
   legal: {
     "@context": "https://schema.org",
     "@type": "WebPage",
-    "name": pageTitle || "Dokumenty prawne - WUSP Jarocin",
-    "description": pageDescription || "Polityki i regulaminy WUSP Jarocin",
+    "name": pageTitle || "Dokumenty prawne - DENI Danuta Smolarek",
+    "description": pageDescription || "Polityki i regulaminy DENI Danuta Smolarek",
     "url": currentUrl,
     "mainEntity": organizationData,
     "genre": "Legal Document",
@@ -244,7 +243,7 @@ const pageConfigs = {
     },
     "isPartOf": {
       "@type": "WebSite",
-      "name": "Wytwórczo Usługowa Spółdzielnia Pracy Jarocin",
+      "name": "DENI Danuta Smolarek",
       "url": origin
     },
     "inLanguage": "pl",

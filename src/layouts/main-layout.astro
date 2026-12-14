@@ -2,7 +2,7 @@
 // layouts/main-layout.astro
 import Navbar from '../components/navbar.astro'
 import Footer from '../components/footer.tsx'
-import GoogleAnalytics from '../components/GoogleAnalytics.astro'
+import '../styles/global.css'
 
 export interface LayoutProps {
   title: string
@@ -18,7 +18,7 @@ const {
   canonicalUrl
 } = Astro.props as LayoutProps
 
-const SITE_SUFFIX = "WUSP Jarocin"
+const SITE_SUFFIX = "Deni"
 const isHome = Astro.url.pathname === "/"
 const pageTitle = isHome ? title : `${title} | ${SITE_SUFFIX}`
 const canonical = canonicalUrl ?? new URL(Astro.url.pathname, Astro.site).toString()
@@ -34,7 +34,7 @@ const globalStyles = `
   }
 
   a:focus-visible {
-    outline: 2px solid theme('colors.primary.200');
+    outline: 2px solid #292f36;
     outline-offset: 2px;
   }
 
@@ -52,22 +52,49 @@ const globalStyles = `
     <meta name="robots" content={robots} />
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    <meta name="google-site-verification" content="xvXG3rZMSFvEn-K4FY67d0ngYVtCWBqN3y6E7zR20Dk" />
+    <meta name="google-site-verification" content="d5P6tZRyoqHVC3bIE0r7Q2zRJ32In89wANIjkayeeIk" />
 
-    <GoogleAnalytics />
+    <meta property="og:type" content="website" />
+    <meta property="og:locale" content="pl_PL" />
+    <meta property="og:site_name" content="DENI Danuta Smolarek" />
+    <meta property="og:title" content={pageTitle} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonical} />
+    <meta property="og:image" content={new URL('/deni-logo.png', Astro.site)} />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content={pageTitle} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={new URL('/deni-logo.png', Astro.site)} />
+    <meta name="theme-color" content="#292f36" />
+
+    <!-- Fonts: preconnect + preload woff2 (latin + latin-ext dla polskich znakow) -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/merriweather/v33/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqqJ-mXq1Gi.woff2" />
+    <link rel="preload" as="font" type="font/woff2" crossorigin href="https://fonts.gstatic.com/s/merriweather/v33/u-4e0qyriQwlOrhSvowK_l5UcA6zuSYEqOzpPe3HOZJ5eX1WtLaQwmYiSeqkJ-mXq1Gi3iE.woff2" />
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Merriweather:wght@300;400;700&display=swap" />
+
+    <!-- Favicon -->
+    <link rel="icon" href="/favicon.ico" sizes="any" />
+    <link rel="apple-touch-icon" href="/deni-logo.png" />
+
 
     <!-- Global Styles -->
     <style set:html={globalStyles}></style>
   </head>
-  <body>
-    <main>
+  <body class="font-merriweather">
+    <a href="#main-content" class="sr-only focus:not-sr-only focus:absolute focus:top-2 focus:left-2 focus:z-50 focus:bg-primary-200 focus:text-white focus:px-4 focus:py-2 focus:rounded">Przejdź do treści</a>
+    <main id="main-content">
       <Navbar />
       <slot />
       <Footer />
     </main>
     <p class="tracking-tight text-base text-center border border-gray-300 bg-white py-10 lg:text-[18px] text-text-gray">
-      Copyright © WUSP Jarocin | Utworzone przez <a href="https://www.wojciechsmolarek.pl/">Wojciecha Smolarka</a>
+      Copyright © Deni | Utworzone przez <a href="https://www.wojciechsmolarek.pl/">Wojciecha Smolarka</a>
     </p>
+
+    <a href="tel:+48607442592" class="lg:hidden fixed bottom-0 inset-x-0 z-50 bg-primary-200 text-white text-center py-4 text-lg font-medium shadow-[0_-2px_12px_rgba(0,0,0,0.18)]" aria-label="Zadzwoń pod numer +48 607 442 592">Zadzwoń: +48 607 442 592</a>
+    <div class="h-14 lg:hidden" aria-hidden="true"></div>
 
     <!-- Alpine.js -->
     <script>

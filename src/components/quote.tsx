@@ -15,7 +15,7 @@ const QuoteText = ({text, name} : QuoteProps) => {
                 className="flex flex-col w-full items-center justify-center gap-4 lg:gap-8 lg:mx-[-30px]">
                 <Quote/>
                 <span
-                    className="text-[20px] leading-[33px] lg:text-[35px] lg:leading-[43.75px] italic tracking-wide font-dm text-primary-200 text-center">
+                    className="text-[20px] leading-[28px] lg:text-[35px] lg:leading-[43.75px] italic tracking-wide font-dm text-primary-200 text-center">
                     {text}
                 </span>
                 <p

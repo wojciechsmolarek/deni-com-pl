@@ -11,10 +11,10 @@ import Instagram from '../icons/instagram.tsx';
 import { Image } from "astro:assets";
 
 // Common CSS classes for reusability
-const containerClasses = "w-full px-12 lg:px-0 mx-auto lg:max-w-[1200px]";
-const sectionSpacing = "pt-[100px] lg:pt-[150px]";
-const headingClasses = "text-[30px] text-center lg:text-left font-dm tracking-wide leading-8 md:leading-[62.50px] md:text-[50px] text-text-blue";
-const textClasses = "text-base md:text-[22px] text-center lg:text-left tracking-tight font-jost text-text-gray leading-[33px]";
+const containerClasses = "w-full px-6 sm:px-12 lg:px-0 mx-auto lg:max-w-[1200px]";
+const sectionSpacing = "pt-[72px] lg:pt-[110px]";
+const headingClasses = "text-[26px] text-center lg:text-left font-dm tracking-wide leading-8 md:leading-[54px] md:text-[42px] text-text-blue";
+const textClasses = "text-base md:text-[19px] text-center lg:text-left tracking-tight font-jost text-text-gray leading-[28px]";
 
 // Content sections data for better maintainability
 const contentSections = [
@@ -43,19 +43,6 @@ const contentSections = [
     layout: "reverse",
     gap: "gap-24",
     textMaxWidth: "lg:max-w-[95%]"
-  },
-  {
-    title: "Firma z licznymi wyróżnieniami",
-    text: 'Możemy pochwalić się prestiżowymi certyfikatami „Firma Godna Zaufania". Certyfikaty te przyznawane są przedsiębiorstwom, które wyróżniają się rzetelnością, wysoką jakością usług oraz pozytywną opinią wśród klientów i partnerów biznesowych.',
-    image: {
-      src: "/imgs/certyfikaty-wusp-jarocin.webp",
-      alt: "Certyfikaty i dyplomy WUSP Jarocin",
-      width: 659,
-      height: 377
-    },
-    layout: "normal",
-    gap: "gap-10",
-    textMaxWidth: "lg:max-w-[85%]"
   }
 ];
 
@@ -101,12 +88,12 @@ const teamImages = [
 
   <!-- Quote Section -->
   <section 
-    class="w-full px-12 lg:px-0 pt-[100px] lg:pt-[200px] lg:max-w-[1200px] mx-auto flex items-center justify-center"
+    class="w-full px-6 sm:px-12 lg:px-0 pt-[72px] lg:pt-[140px] lg:max-w-[1200px] mx-auto flex items-center justify-center"
     aria-label="Cytat firmowy"
   >
     <QuoteText 
       text="Nasze doświadczenie to gwarancja jakości każdego zamówienia." 
-      name="WUSP Jarocin"
+      name="DENI Danuta Smolarek"
       client:load
     />
   </section>
@@ -147,13 +134,13 @@ const teamImages = [
   <!-- Team Section -->
    {/* 
   <section 
-    class="w-full py-[100px] lg:py-[185px] mt-[173px] px-12 lg:px-0 mx-auto bg-primary-300"
+    class="w-full py-[100px] lg:py-[185px] mt-[173px] px-6 sm:px-12 lg:px-0 mx-auto bg-primary-300"
     aria-labelledby="team-title"
   >
     <div class="w-full flex flex-col gap-10 lg:max-w-[1200px] mx-auto">
       <h2 
         id="team-title"
-        class="font-dm tracking-wide text-center leading-[37px] lg:leading-[62.50px] text-[30px] lg:text-[50px] w-full lg:max-w-[50%] pb-9 mx-auto"
+        class="font-dm tracking-wide text-center leading-[37px] lg:leading-[54px] text-[26px] lg:text-[42px] w-full lg:max-w-[50%] pb-9 mx-auto"
       >
         Nasz zespół
       </h2>

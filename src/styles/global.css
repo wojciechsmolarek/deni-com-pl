@@ -1,0 +1,67 @@
+@import "tailwindcss";
+
+/* Font zastepczy dopasowany metrycznie do Merriweather (mniejszy CLS przy podmianie fontu) */
+@font-face {
+  font-family: "Merriweather Fallback";
+  src: local("Georgia"), local("Times New Roman");
+  size-adjust: 110%;
+  ascent-override: 92%;
+  descent-override: 26%;
+  line-gap-override: 0%;
+}
+
+@theme {
+  --color-primary-100: #cda274;
+  --color-primary-200: #292f36;
+  --color-primary-300: #f4f0ec;
+  --color-primary-400: #e2e2e2;
+  --color-primary-500: #a35b0e;
+
+  --color-text-blue: #1b2534;
+  --color-text-gray: #4d4f52;
+  --color-text-gray-100: #5f5f5f;
+  --color-text-gray-200: #4d5053;
+  --color-text-gray-300: #e5e5e5;
+
+
+  /* Nieco mniejsza skala typografii (bardziej zwarty tekst niz domyslna) */
+  --text-base: 0.9375rem;
+  --text-lg: 1.0625rem;
+  --text-xl: 1.1875rem;
+  --text-2xl: 1.375rem;
+  --text-4xl: 2rem;
+  --text-5xl: 2.75rem;
+  --text-6xl: 3.25rem;
+  --text-7xl: 4rem;
+
+  --font-dm: "DM Serif Display", serif;
+  --font-inter: "Inter", sans-serif;
+  --font-playfair: "Playfair Display", serif;
+  --font-merriweather: "Merriweather", "Merriweather Fallback", Georgia, serif;
+}
+
+/* Custom utilities (poprzednio z tailwind.config.cjs) */
+.center {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.startCenter {
+  display: flex;
+  align-items: center;
+}
+.btwn {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Tailwind v4 zmienil domyslny kolor obramowan na currentColor;
+   przywracam zachowanie z v3 (gray-200), zeby wyglad sie nie rozjechal */
+@layer base {
+  *,
+  ::after,
+  ::before {
+    border-color: var(--color-gray-200);
+  }
+}

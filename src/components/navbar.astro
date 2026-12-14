@@ -7,7 +7,6 @@ const menuItems = [
   { name: 'Oferta', href: '/oferta' },
   { name: 'Realizacje', href: '/realizacje' },
   { name: 'Park maszynowy', href: '/park-maszynowy' },
-  { name: 'MebleJarocin.com', href: 'https://meblejarocin.com/' },
   { name: 'Kontakt', href: '/kontakt' },
 ];
 
@@ -32,13 +31,14 @@ const speculationRules = {
 
 <header
   x-data="{ open: false }"
-  class="bg-white transition-colors duration-300"
+  class="bg-white sticky top-0 z-50 shadow-[0_2px_16px_rgba(41,47,54,0.08)] transition-shadow duration-300"
 >
-  <div class="mx-auto flex max-w-[1200px] items-center justify-between px-12 py-11 xl:px-0">
+  <div class="mx-auto flex max-w-[1200px] items-center justify-between px-6 sm:px-12 py-5 lg:py-6 xl:px-0">
     <!-- Logo -->
     <div class="flex">
       <a
         href="/"
+        aria-label="DENI Danuta Smolarek - strona główna"
         class="focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-200 focus-visible:rounded-sm"
       >
         <Logo />
@@ -53,19 +53,11 @@ const speculationRules = {
           class="text-xl leading-6 font-jost text-primary-200 relative group py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-200 focus-visible:rounded-sm transition-colors"
           class:list={[
             { 'font-medium': currentPath === href },
-            { 'text-[#e10101]': href === 'https://meblejarocin.com/' }
           ]}
           aria-current={currentPath === href ? "page" : undefined}
-          target={href === 'https://meblejarocin.com/' ? '_blank' : undefined}
-          rel={href === 'https://meblejarocin.com/' ? 'noopener noreferrer' : undefined}
-          aria-label={href === 'https://meblejarocin.com/' ? `${name} (otwiera się w nowym oknie)` : undefined}
         >
           <span>{name}</span>
-          <span class="absolute bottom-0 left-0 w-full h-0.5 transform scale-x-0 transition-transform duration-300 ease-out origin-left group-hover:scale-x-100 group-focus-visible:scale-x-100" 
-                class:list={[
-                  { 'bg-primary-200': href !== 'https://meblejarocin.com/' },
-                  { 'bg-[#e10101]': href === 'https://meblejarocin.com/' }
-                ]}></span>
+          <span class="absolute bottom-0 left-0 w-full h-0.5 transform scale-x-0 transition-transform duration-300 ease-out origin-left group-hover:scale-x-100 group-focus-visible:scale-x-100 bg-primary-200"></span>
         </a>
       ))}
     </nav>
@@ -79,7 +71,7 @@ const speculationRules = {
         aria-controls="mobile-menu"
         :aria-expanded="open"
       >
-        <span class="sr-only">Toggle menu</span>
+        <span class="sr-only">Pokaż lub ukryj menu</span>
         <svg
           class="h-6 w-6"
           x-show="!open"
@@ -108,7 +100,7 @@ const speculationRules = {
 
   <!-- Mobile Menu Content -->
   <div
-    class="xl:hidden mx-auto max-w-[1200px] px-12"
+    class="xl:hidden mx-auto max-w-[1200px] px-6 sm:px-12"
     id="mobile-menu"
     x-show="open"
     x-transition:enter="transition ease-out duration-300"
@@ -124,15 +116,11 @@ const speculationRules = {
         {menuItems.map(({ name, href }) => (
           <a
             href={href}
-            class="text-primary-200 group inline-flex py-6 text-2xl font-jost tracking-tight transition focus-visible:outline-none hover:text-primary-100"
+            class="text-primary-200 group inline-flex py-4 text-xl font-jost tracking-tight transition focus-visible:outline-none hover:text-primary-100"
             class:list={[
               { 'font-medium': currentPath === href },
-              { 'text-[#e10101]': href === 'https://meblejarocin.com/' }
             ]}
             @click="open = false"
-            target={href === 'https://meblejarocin.com/' ? '_blank' : undefined}
-            rel={href === 'https://meblejarocin.com/' ? 'noopener noreferrer' : undefined}
-            aria-label={href === 'https://meblejarocin.com/' ? `${name} (otwiera się w nowym oknie)` : undefined}
           >
             <div class="group-focus-visible:outline-primary-200 flex flex-1 items-center rounded-2xl group-focus-visible:outline group-focus-visible:outline-2 group-focus-visible:outline-offset-2">
               <span>{name}</span>

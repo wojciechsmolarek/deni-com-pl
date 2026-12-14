@@ -20,31 +20,10 @@ const services = [
     url: '/park-maszynowy'
   },
   {
-    title: 'Sprzedaż mebli online',
-    text: 'Oferujemy sprzedaż mebli tapicerowanych, uszytych w 100% przez naszą firmę.',
-    url: 'https://meblejarocin.com/'
+    title: 'Szycie poduszek i materacy',
+    text: 'Profesjonalne szycie poduszek dekoracyjnych, materacy i narożników z dbałością o detale.',
+    url: '/oferta'
   },  
-];
-
-const reviews = [
-  {
-    img: '/natasha.png',
-    name: 'Nattasha Mith',
-    location: 'Sydney, USA',
-    review: 'Lorem Ipsum is simply dummy text of the typesetting industry. Ipsum has been.'
-  },
-  {
-    img: '/benny.png',
-    name: 'Benny Roll',
-    location: 'Sydney, New York',
-    review: 'Lorem Ipsum is simply dummy text of the typesetting industry. Ipsum has been.'
-  },
-  {
-    img: '/raymond.png',
-    name: 'Raymond Galario',
-    location: 'Sydney, Australia',
-    review: 'Lorem Ipsum is simply dummy text of the typesetting industry. Ipsum has been.'
-  },
 ];
 
 const projects = [
@@ -81,23 +60,24 @@ const clientLogos = [
   { img: '/logo-pylon.svg', name: 'Pylon' },
 ];
 
+// Prawdziwe statystyki DENI (od 2017 roku)
 const experiences = [
-  { num: 69, text:'Lat na rynku' },
-  { num: 50, text:'Zatrudnionych osób' },
+  { num: 9, text:'Lat doświadczenia' },
+  { num: 100, text:'Zrealizowanych projektów' },
+  { num: 50, text:'Typów wyrobów tapicerskich' },
   { num: 15, text:'Partnerów biznesowych' },
-  { num: 25, text:'Typów tapicerowanych mebli' },
 ];
 
 // Common CSS classes for reusability
-const containerClasses = "lg:max-w-[1200px] px-12 xl:px-0 w-full mx-auto";
-const sectionSpacing = "pt-[100px] lg:pt-[200px]";
-const headingClasses = "font-dm tracking-wide text-center leading-[37px] lg:leading-[62.50px] text-[30px] lg:text-[50px]";
-const textClasses = "text-base md:text-[22px] text-center tracking-tight text-text-gray leading-[33px]";
+const containerClasses = "lg:max-w-[1200px] px-6 sm:px-12 xl:px-0 w-full mx-auto";
+const sectionSpacing = "pt-[72px] lg:pt-[140px]";
+const headingClasses = "font-dm tracking-wide text-center leading-[37px] lg:leading-[54px] text-[26px] lg:text-[42px]";
+const textClasses = "text-base md:text-[19px] text-center tracking-tight text-text-gray leading-[28px]";
 ---
 
 <MainLayout 
-  title="Wytwórczo Usługowa Spółdzielnia Pracy Jarocin - szwalnia tapicerki meblowej"
-  description="Szwalnia tapicerki meblowej. Narożniki, zestawy mebli, sofy, kanapy. Gwarancja wykonanania. Zapraszamy do współpracy."
+  title="DENI Danuta Smolarek - Profesjonalna szwalnia tapicerki meblowej Jarocin"
+  description="Szwalnia tapicerki meblowej w Jarocinie od 2017 roku. Szycie poduszek dekoracyjnych, materacy, narożniki. Gwarancja jakości i terminowości. Zapraszamy do współpracy."
 >
 
   <!-- Structured Data -->
@@ -105,16 +85,16 @@ const textClasses = "text-base md:text-[22px] text-center tracking-tight text-te
   pageType="home"
   />
 
- <!-- Hero Banner -->
+  <!-- Hero Banner -->
   <section 
-  class="relative w-full bg-no-repeat bg-cover lg:min-h-[70vh] px-12 xl:px-0 flex items-center"
+  class="relative w-full bg-no-repeat bg-cover lg:min-h-[70vh] px-6 sm:px-12 xl:px-0 flex items-center"
   aria-label="Baner główny"
   >
     <img
       srcset="/imgs/banner-homepage-400w.webp 400w, /imgs/banner-homepage-600w.webp 600w, /imgs/banner-homepage-800w.webp 800w, /imgs/banner-homepage-1000w.webp 1000w, /imgs/banner-homepage-1200w.webp 1200w, /imgs/banner-homepage-1600w.webp 1600w, /imgs/banner-homepage.webp 2000w"
       sizes="(max-width: 400px) 400px, (max-width: 600px) 600px, (max-width: 800px) 800px, (max-width: 1000px) 1000px, (max-width: 1200px) 1200px, (max-width: 1600px) 1600px, (min-width: 1601px) 2000px"
       src="/imgs/banner-homepage.webp"
-      alt="Banner główny strony WUSP, przedstawiający narzędzia krawcowej"
+      alt="Banner główny strony DENI, przedstawiający narzędzia krawcowe i tapicerskie"
       width="2333"
       height="1159"
       loading="eager"
@@ -179,7 +159,7 @@ const textClasses = "text-base md:text-[22px] text-center tracking-tight text-te
       </h2>
       
       <p class={`${textClasses} text-left`}>
-        Od 1956 roku, jako solidny podwykonawca, wspieramy firmy z branży krawcowo-odzieżowej oraz tapicerskiej. Łączymy tradycję rzemiosła z nowoczesną technologią, oferując kompleksową obsługę – od prototypu po produkcję seryjną.
+        Od 2017 roku, jako doświadczona szwalnia usługowa, wspieramy firmy z branży meblarskiej oraz akustycznej. Łączymy tradycję rzemiosła z nowoczesną technologią, oferując kompleksową obsługę – od prototypu po produkcję seryjną.
       </p>
       
       <div class="flex gap-4 items-center">
@@ -204,7 +184,7 @@ const textClasses = "text-base md:text-[22px] text-center tracking-tight text-te
       <Picture 
         formats={['avif', 'webp']}
         src="/imgs/magazyn-z-materialami.webp"
-        alt="Wnętrze domu z tapicerką meblową"
+        alt="Wnętrze szwalni z materiałami tapicerskimi"
         width={653}
         height={700}
         class="w-full h-auto hover:scale-105 transition-transform duration-700 rounded-[3%_25%_3%_25%/3%_25%_3%_25%]"
@@ -213,43 +193,10 @@ const textClasses = "text-base md:text-[22px] text-center tracking-tight text-te
     </div>
   </section>
 
-{/* 
-  <!-- Reviews Section -->
-  <section class={`${containerClasses} ${sectionSpacing}`} aria-labelledby="reviews-heading">
-    <div class="w-full bg-primary-300 rounded-[48px] px-6 py-20">
-      <h2 id="reviews-heading" class={`${headingClasses} max-w-2xl pb-9 mx-auto`}>
-        Opinie naszych partnerów
-      </h2>
-      
-      <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 lg:gap-10">
-        {reviews.map((review) => (
-          <article class="bg-white max-w-sm px-9 py-12 rounded-3xl mx-auto shadow-sm hover:shadow-md transition-shadow duration-300">
-            <div class="flex flex-col sm:flex-row gap-6 items-center mb-6">
-              <Picture 
-                src={review.img} 
-                alt={`Zdjęcie ${review.name}`} 
-                loading="lazy" 
-                width={50} 
-                height={50}
-                class="rounded-full"
-              />
-              <div class="text-center sm:text-left">
-                <h3 class="text-primary-200 text-lg lg:text-xl font-dm">{review.name}</h3>
-                <p class="text-text-gray-200">{review.location}</p>
-              </div>
-            </div>
-            <p class="font-jost text-text-gray text-center sm:text-left">{review.review}</p>
-          </article>
-        ))}
-      </div>
-    </div>
-  </section>
-*/}
-
   <!-- Client Logos -->
   <section class={`${containerClasses} ${sectionSpacing}`} aria-label="Nasi klienci">
     <header class="text-center mb-12 lg:mb-20">
-      <h2 id="projects-heading" class={`${headingClasses} max-w-2xl pb-2 mx-auto`}>
+      <h2 id="clients-heading" class={`${headingClasses} max-w-2xl pb-2 mx-auto`}>
         Zaufali nam
       </h2>
     </header>
@@ -306,7 +253,7 @@ const textClasses = "text-base md:text-[22px] text-center tracking-tight text-te
 
   <!-- Experience Section -->
   <section 
-    class="w-full bg-primary-300 px-12 xl:px-0 mx-auto mt-24 lg:mt-48 py-32"
+    class="w-full bg-primary-300 px-6 sm:px-12 xl:px-0 mx-auto mt-24 lg:mt-48 py-32"
     aria-label="Nasze doświadczenie"
   >
     <div class="max-w-6xl mx-auto grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
@@ -320,21 +267,21 @@ const textClasses = "text-base md:text-[22px] text-center tracking-tight text-te
   <section class={`${containerClasses} pt-16 lg:pt-24`} aria-labelledby="company-description">
     <header class="text-center mb-8">
       <h2 class={`${headingClasses} max-w-2xl pb-5 mx-auto`}>
-        Szwalnia usługowa i spółdzielnia produkcyjna – Jarocin
+        Profesjonalna szwalnia tapicerki meblowej – Jarocin
       </h2>
     </header>
     
     <div class="max-w-4xl mx-auto space-y-6">
       <p class={textClasses}>
-        Wytwórczo Usługowa Spółdzielnia Pracy Jarocin to doświadczona <strong>szwalnia usługowa</strong>, która od lat realizuje zamówienia dla firm z całej Polski. Naszymi głównymi klientami są producenci mebli, łóżek, sof, a także firmy z branży akustycznej, dla których wykonujemy pokrowce na głośniki oraz elementy tapicerskie.
+        DENI Danuta Smolarek to doświadczona <strong>szwalnia usługowa</strong>, która od 2017 roku realizuje zamówienia dla firm z całej Polski. Naszymi głównymi klientami są producenci mebli, łóżek, sof, a także firmy z branży akustycznej, dla których wykonujemy pokrowce na głośniki oraz elementy tapicerskie.
       </p>
       
       <p class={textClasses}>
-        Nasza spółdzielnia z Jarocina dysponuje <a href="/park-maszynowy" class="underline hover:no-underline">nowoczesnym parkiem maszynowym</a> i doświadczonym zespołem specjalistów, co pozwala nam realizować nawet najbardziej wymagające projekty w dużych wolumenach.
+        Nasza firma z Jarocina dysponuje <a href="/park-maszynowy" class="underline hover:no-underline">nowoczesnym parkiem maszynowym</a> i doświadczonym zespołem specjalistów, co pozwala nam realizować nawet najbardziej wymagające projekty w dużych wolumenach.
       </p>
       
       <p class={textClasses}>
-        Wytwórczo Usługowa Spółdzielnia Pracy Jarocin to sprawdzony wybór dla biznesu – realizujemy zamówienia seryjne, prototypy oraz nietypowe projekty, zawsze z dbałością o najwyższą jakość i terminowość.
+        DENI Danuta Smolarek to sprawdzony wybór dla biznesu – realizujemy zamówienia seryjne, prototypy oraz nietypowe projekty, zawsze z dbałością o najwyższą jakość i terminowość.
       </p>
     </div>
   </section>

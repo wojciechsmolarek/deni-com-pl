@@ -3,20 +3,24 @@ import MainLayout from '../layouts/main-layout.astro';
 import StructuredData from '../components/structured-data.astro';
 import PageBanner from '../components/page-banner.astro';
 
-// Content sections data for better maintainability
+export const metadata = {
+  title: "Regulamin - DENI Danuta Smolarek",
+  description: "Regulamin strony internetowej DENI Danuta Smolarek. Sprawdź zasady korzystania z naszej strony oraz oferowanych usług.",
+};
+
 const regulationSections = [
   {
     title: "1. Postanowienia ogólne",
     items: [
-      `Niniejszy regulamin określa zasady korzystania ze strony internetowej dostępnej pod adresem <strong>www.wusp-jarocin.pl</strong> (dalej: „Strona").`,
-      `Właścicielem Strony jest Wytwórczo Usługowa Spółdzielnia Pracy Jarocin z siedzibą przy ul. Wojska Polskiego 47, 63-200 Jarocin, NIP: 6170001384, KRS: 0000146398, REGON: 000843052.`,
-      `Kontakt z właścicielem Strony możliwy jest poprzez e-mail: <a href="mailto:kontakt@wusp-jarocin.pl" class="text-primary-200 underline">kontakt@wusp-jarocin.pl</a> lub telefon: <a href="tel:+48607442592" class="text-primary-200 underline">+48 607 442 592</a>.`
+      `Niniejszy regulamin określa zasady korzystania ze strony internetowej dostępnej pod adresem <strong>https://deni.com.pl</strong> (dalej: „Strona").`,
+      `Właścicielem Strony jest DENI Danuta Smolarek z siedzibą przy ul. Wojska Polskiego 47, 63-200 Jarocin, NIP: 6171201286.`,
+      `Kontakt z właścicielem Strony możliwy jest poprzez e-mail: <a href="mailto:biuro@deni.com.pl" class="text-primary-200 underline">biuro@deni.com.pl</a> lub telefon: <a href="tel:+48607442592" class="text-primary-200 underline">+48 607 442 592</a>.`
     ]
   },
   {
     title: "2. Zakres działalności",
     items: [
-      "Strona internetowa ma charakter informacyjny i prezentuje ofertę usług szwalniczych świadczonych przez Wytwórczo Usługową Spółdzielnię Pracy Jarocin.",
+      "Strona internetowa ma charakter informacyjny i prezentuje ofertę usług szwalniczych świadczonych przez DENI Danuta Smolarek.",
       "Usługi realizowane są na podstawie indywidualnych zamówień i ustaleń z klientem.",
       "Szczegółowe warunki realizacji usług, w tym terminy, ceny oraz ewentualne przekazanie praw autorskich (jeśli dotyczy), ustalane są indywidualnie i potwierdzane w umowie lub zamówieniu."
     ]
@@ -32,56 +36,56 @@ const regulationSections = [
   {
     title: "4. Zasady współpracy",
     items: [
-      "Wszelkie zamówienia realizowane są na podstawie indywidualnych ustaleń pomiędzy klientem a Wytwórczo Usługową Spółdzielnią Pracy Jarocin.",
-      "Rozliczenia za wykonane usługi odbywają się na podstawie faktury VAT wystawianej przez Spółdzielnię.",
+      "Wszelkie zamówienia realizowane są na podstawie indywidualnych ustaleń pomiędzy klientem a DENI Danuta Smolarek.",
+      "Rozliczenia za wykonane usługi odbywają się na podstawie faktury VAT wystawianej przez DENI Danuta Smolarek.",
       "Szczegółowe warunki realizacji zamówień oraz ewentualnego przekazania praw autorskich (jeśli dotyczy) określane są w umowie zawieranej z klientem."
     ]
   },
   {
     title: "5. Ochrona danych osobowych",
     items: [
-      "Właściciel Strony przetwarza dane osobowe użytkowników zgodnie z obowiązującymi przepisami prawa, w tym Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO).",
+      "DENI Danuta Smolarek przetwarza dane osobowe użytkowników zgodnie z obowiązującymi przepisami prawa, w tym Rozporządzeniem Parlamentu Europejskiego i Rady (UE) 2016/679 (RODO).",
       "Szczegółowe informacje dotyczące przetwarzania danych osobowych znajdują się w Polityce Prywatności dostępnej na Stronie."
     ]
   },
   {
     title: "6. Prawa własności intelektualnej",
     items: [
-      "Wszelkie materiały zamieszczone na Stronie są chronione prawami autorskimi i należą do Wytwórczo Usługowej Spółdzielni Pracy Jarocin lub zostały wykorzystane za zgodą uprawnionych podmiotów.",
+      "Wszelkie materiały zamieszczone na Stronie są chronione prawami autorskimi i należą do DENI Danuta Smolarek lub zostały wykorzystane za zgodę uprawnionych podmiotów.",
       "Kopiowanie, rozpowszechnianie lub wykorzystywanie treści ze Strony bez zgody właściciela jest zabronione."
     ]
   },
   {
     title: "7. Odpowiedzialność",
     items: [
-      "Właściciel Strony dokłada wszelkich starań, aby treści zamieszczone na Stronie były aktualne i rzetelne, jednak nie ponosi odpowiedzialności za ich wykorzystanie przez użytkowników.",
-      "Właściciel nie odpowiada za przerwy w działaniu Strony wynikające z przyczyn technicznych lub niezależnych od niego."
+      "DENI Danuta Smolarek dokłada wszelkich starań, aby treści zamieszczone na Stronie były aktualne i rzetelne, jednak nie ponosi odpowiedzialności za ich wykorzystanie przez użytkowników.",
+      "DENI nie odpowiada za przerwy w działaniu Strony wynikające z przyczyn technicznych lub niezależnych od niego."
     ]
   },
   {
     title: "8. Postanowienia końcowe",
     items: [
       "Regulamin może być zmieniany przez właściciela Strony w dowolnym czasie, a jego zmieniona wersja będzie publikowana na Stronie internetowej.",
-      "Korzystanie ze Strony po wprowadzeniu zmian oznacza akceptację nowego regulaminu.",
-      "Regulamin wchodzi w życie z dniem 19.05.2025 r."
+      "Korzystanie ze Strony po wprowadzeniu zmian oznacza akceptację nowego regulaminu."
     ]
   }
 ];
 
 // Common CSS classes
-const sectionClasses = "max-w-6xl mx-auto py-10 px-6 text-base md:text-[20px] tracking-tight text-text-gray leading-[33px]";
+const sectionClasses = "max-w-6xl mx-auto py-10 px-6 text-base md:text-[20px] tracking-tight text-text-gray leading-[28px]";
 const headingClasses = "text-3xl md:text-4xl font-dm text-primary-200 text-center mb-12";
 ---
 
 <MainLayout 
   title="Regulamin strony" 
-  description="Regulamin strony internetowej Wytwórczo Usługowej Spółdzielni Pracy Jarocin. Sprawdź zasady korzystania z naszej strony oraz oferowanych usług."
+  description="Regulamin strony internetowej DENI Danuta Smolarek. Sprawdź zasady korzystania z naszej strony oraz oferowanych usług."
 >
+
   <!-- Structured Data -->
   <StructuredData 
     pageType="legal"
     pageTitle="Regulamin"
-    pageDescription="Regulamin strony internetowej WUSP Jarocin"
+    pageDescription="Regulamin strony internetowej DENI Danuta Smolarek"
   />
 
   <PageBanner 
@@ -92,7 +96,7 @@ const headingClasses = "text-3xl md:text-4xl font-dm text-primary-200 text-cente
   <!-- Content Sections -->
   {regulationSections.map((section, index) => (
     <section 
-      class={index === 0 ? "max-w-6xl mx-auto py-20 px-6 text-base md:text-[20px] tracking-tight text-text-gray leading-[33px]" : sectionClasses}
+      class={index === 0 ? "max-w-6xl mx-auto py-20 px-6 text-base md:text-[20px] tracking-tight text-text-gray leading-[28px]" : sectionClasses}
       aria-labelledby={`section-${index}-heading`}
     >
       <h2 

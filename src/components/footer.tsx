@@ -1,5 +1,6 @@
 import React from "react";
 import Facebook from "../icons/facebook.tsx";
+import Logo from "../icons/logo.tsx";
 
 // Dane dla sekcji stopki
 const footerSections = [
@@ -39,16 +40,22 @@ const footerSections = [
         isContact: true,
         links: [
             {
-                href: "https://g.co/kgs/hbMyNQs",
+                href: "https://maps.app.goo.gl/EYheRyx9HGrt2aJeA",
                 label: "ul. Wojska Polskiego 47, 63-200 Jarocin",
                 target: "_blank",
                 rel: "noopener noreferrer"
             }, {
-                href: "mailto:kontakt@wusp-jarocin.pl",
-                label: "kontakt@wusp-jarocin.pl"
+                href: "mailto:biuro@deni.com.pl",
+                label: "biuro@deni.com.pl"
             }, {
                 href: "tel:+48607442592",
                 label: "+48 607 442 592"
+            }, {
+                isText: true,
+                label: "NIP: 6171201286"
+            }, {
+                isText: true,
+                label: "REGON: 366009374"
             }
         ]
     }
@@ -109,7 +116,7 @@ const FooterSection = ({
 }) => (
     <div className="col-span-1 flex flex-col gap-4">
         <span
-            className="text-primary-200 font-dm text-[22px] lg:text-[20px] leading-loose">
+            className="text-primary-200 font-dm text-[19px] lg:text-[20px] leading-loose">
             {
                 isContact
                     ? (
@@ -147,22 +154,17 @@ const Footer = () => {
     return (
         <footer className="mt-[135px] w-full" aria-label="Stopka">
             <div
-                className="w-full max-w-[1200px] px-12 xl:px-0 mx-auto pb-[135px] grid grid-cols-1 lg:grid-cols-5 md:grid-cols-2 gap-6">
+                className="w-full max-w-[1200px] px-6 sm:px-12 xl:px-0 mx-auto pb-[135px] grid grid-cols-1 lg:grid-cols-5 md:grid-cols-2 gap-6">
                 <div className="col-span-1 md:col-span-2">
                     <a
                         href="/"
                         className="focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-200 focus-visible:rounded-sm inline-block"
-                        aria-label="Strona główna WUSP Jarocin">
-                        <img
-                            src="/logo-wusp.svg"
-                            alt="Logo WUSP Jarocin"
-                            width="150"
-                            height="120"
-                            loading="lazy"/>
+                        aria-label="Strona główna DENI Danuta Smolarek">
+                        <Logo />
                     </a>
                     <p
                         className="tracking-tight text-base lg:text-[20px] lg:leading-[25px] font-jost text-text-gray pt-[18px] pb-[33px]">
-                        Szwalnia tapicerki meblowej. Gwarancja wykonanania. Zapraszamy do współpracy.
+                        Profesjonalna szwalnia tapicerki meblowej. Gwarancja jakości i terminowości. Zapraszamy do współpracy.
                     </p>
                     <div className="flex gap-5 md:gap-[54px]">
                         <a

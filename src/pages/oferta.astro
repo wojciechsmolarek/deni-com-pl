@@ -14,8 +14,8 @@ import ServiceIconFour from "../icons/service4-icon.tsx";
 import { Picture } from "astro:assets";
 
 // Common CSS classes for reusability
-const containerClasses = "lg:max-w-[1200px] px-12 xl:px-0 w-full mx-auto";
-const sectionSpacing = "pt-[100px] lg:pt-[150px]";
+const containerClasses = "lg:max-w-[1200px] px-6 sm:px-12 xl:px-0 w-full mx-auto";
+const sectionSpacing = "pt-[72px] lg:pt-[110px]";
 
 // Services data
 const services = [
@@ -95,8 +95,8 @@ const howWeWorkDetails = [
 
 // Stats data for overlay
 const stats = [
-  { value: "69", label: "Lat doświadczenia" },
-  { value: "50+", label: "Zatrudnionych osób" }
+  { value: "9+", label: "Lat doświadczenia" },
+  { value: "100+", label: "Zrealizowanych projektów" }
 ];
 ---
 
@@ -118,39 +118,25 @@ const stats = [
 
   <!-- About Section -->
   <section
-    class={`${containerClasses} pt-[70px] lg:pt-[100px]`}
+    class={`${containerClasses} pt-[70px] lg:pt-[72px]`}
     aria-labelledby="about-heading"  
   >
     <h2 
       id="about-heading"
-      class="font-dm tracking-wide text-center leading-[37px] lg:leading-[62.50px] text-[30px] lg:text-[50px] w-full lg:max-w-[50%] pb-5 mx-auto"
+      class="font-dm tracking-wide text-center leading-[37px] lg:leading-[54px] text-[26px] lg:text-[42px] w-full lg:max-w-[50%] pb-5 mx-auto"
     >
       Profesjonalna tapicerka meblowa dla Waszego biznesu
     </h2>
     
-    <p class="text-base md:text-[20px] text-center tracking-tight text-text-gray leading-[33px] lg:max-w-[60%] mx-auto">
-      Wytwórczo Usługowa Spółdzielnia Pracy Jarocin to doświadczona <strong>szwalnia usługowa</strong>, która od lat pomaga firmom z całej Polski rozwijać swój biznes dzięki profesjonalnej tapicerce meblowej. Jesteśmy Waszym niezawodnym partnerem w produkcji wysokiej jakości pokrowców, tapicerki na zamówienie oraz elementów tekstylnych, które wyróżnią Wasze produkty na rynku.
+    <p class="text-base md:text-[20px] text-center tracking-tight text-text-gray leading-[28px] lg:max-w-[60%] mx-auto">
+      DENI Danuta Smolarek to doświadczona <strong>szwalnia usługowa</strong>, która od 2017 roku pomaga firmom z całej Polski rozwijać swój biznes dzięki profesjonalnej tapicerce meblowej. Jesteśmy Waszym niezawodnym partnerem w produkcji wysokiej jakości pokrowców, tapicerki na zamówienie oraz elementów tekstylnych, które wyróżnią Wasze produkty na rynku.
     </p>
     
-    <p class="text-base md:text-[20px] text-center tracking-tight text-text-gray leading-[33px] lg:max-w-[60%] mx-auto py-4">
+    <p class="text-base md:text-[20px] text-center tracking-tight text-text-gray leading-[28px] lg:max-w-[60%] mx-auto py-4">
       Współpracujemy z producentami mebli, łóżek, sof oraz firmami z branży akustycznej, oferując im przewagę konkurencyjną dzięki precyzyjnemu wykonaniu i terminowej realizacji. Nasze usługi krawieckie i produkcja tapicerki meblowej pozwalają Waszym klientom cieszyć się wyjątkową jakością i trwałością produktów.
     </p>
     
-    <!-- CTA Box -->
-    <div class="bg-primary-300 p-6 rounded-2xl border-l-4 border-primary-200 mt-6 lg:max-w-[60%] mx-auto py-4">
-      <p class="text-base md:text-[20px] text-center tracking-tight text-text-gray leading-[33px]">
-        <strong class="text-primary-200">Dodatkowo dla klientów detalicznych</strong> uruchomiliśmy sklep internetowy 
-        <a 
-          href="https://meblejarocin.com/" 
-          class="text-primary-200 hover:text-primary-100 underline font-bold text-lg transition-colors duration-200"
-          target="_blank"
-          rel="noopener noreferrer"
-          aria-label="Odwiedź sklep meblejarocin.com (otwiera się w nowej karcie)"
-        >
-          meblejarocin.com
-        </a>, gdzie każdy może znaleźć gotowe rozwiązania meblowe w atrakcyjnych cenach.
-      </p>
-    </div>      
+
   </section>
 
   <!-- Services Section -->
@@ -160,7 +146,7 @@ const stats = [
   >
     <h2 
       id="services-heading"
-      class="font-dm text-[30px] lg:text-[42px] leading-tight text-primary-200 mb-12 text-center"
+      class="font-dm text-[26px] lg:text-[42px] leading-tight text-primary-200 mb-12 text-center"
     >
       Zakres naszych usług
     </h2>
@@ -182,19 +168,19 @@ const stats = [
   
   <!-- Why Choose Us Section -->
   <section 
-    class={`w-full ${sectionSpacing} px-12 lg:px-0 mx-auto lg:max-w-[1200px]`}
+    class={`w-full ${sectionSpacing} px-6 sm:px-12 lg:px-0 mx-auto lg:max-w-[1200px]`}
     aria-labelledby="why-choose-heading"
   >
     <div class="w-full flex flex-col-reverse lg:flex-row justify-between gap-10 items-center">
       <div class="flex flex-col gap-6">
         <h2 
           id="why-choose-heading"
-          class="text-[30px] text-center lg:text-left font-dm tracking-wide leading-8 md:leading-[62.50px] md:text-[50px] text-text-blue"
+          class="text-[26px] text-center lg:text-left font-dm tracking-wide leading-8 md:leading-[54px] md:text-[42px] text-text-blue"
         >
           Dlaczego warto z nami współpracować
         </h2>
         
-        <p class="text-base md:text-[22px] lg:max-w-[85%] text-center lg:text-left tracking-tight font-jost text-text-gray leading-[33px]">
+        <p class="text-base md:text-[19px] lg:max-w-[85%] text-center lg:text-left tracking-tight font-jost text-text-gray leading-[28px]">
           Dzięki <a 
             href="/park-maszynowy" 
             class="text-primary-200 hover:text-primary-100 underline transition-colors duration-200"
@@ -267,23 +253,23 @@ const stats = [
 
   <!-- How We Work Section -->
   <section 
-    class="px-12 xl:px-0 w-full mt-[100px] lg:mt-[200px] min-h-screen"
+    class="px-6 sm:px-12 xl:px-0 w-full mt-[100px] lg:mt-[200px] min-h-screen"
     aria-labelledby="process-heading"
   >
     <div class="w-full lg:max-w-[1200px] p-12 mx-auto lg:px-[116px] lg:py-[160px] bg-primary-300 rounded-[70px]">
       <h2 
         id="process-heading"
-        class="font-dm tracking-wide text-center leading-[37px] lg:leading-[62.50px] text-[30px] lg:text-[50px] w-full capitalize lg:max-w-[50%] pb-2 mx-auto"
+        class="font-dm tracking-wide text-center leading-[37px] lg:leading-[54px] text-[26px] lg:text-[42px] w-full capitalize lg:max-w-[50%] pb-2 mx-auto"
       >
         Jak realizujemy zamówienia
       </h2>
       
-      <p class="text-base md:text-[22px] text-center tracking-tight font-jost text-text-gray leading-[33px] lg:max-w-[60%] mx-auto">
+      <p class="text-base md:text-[19px] text-center tracking-tight font-jost text-text-gray leading-[28px] lg:max-w-[60%] mx-auto">
         Nasz sprawdzony proces realizacji zamówień gwarantuje najwyższą jakość tapicerki meblowej i terminowość dostaw. Zobacz, jak profesjonalnie podchodzimy do każdego projektu.
       </p>
 
       <!-- Process Steps -->
-      <div class="pt-[70px] lg:pt-[100px] flex flex-col gap-[70px]">
+      <div class="pt-[70px] lg:pt-[72px] flex flex-col gap-[70px]">
         {howWeWorkDetails.map((detail, index) => {
           const ImageIcon = detail.imgIcon;
           const NumberIcon = detail.numIcon;
@@ -312,11 +298,11 @@ const stats = [
                 <div class="flex flex-col gap-3">
                   <h3 
                     id={`step-${index + 1}-title`}
-                    class="text-text-blue font-dm text-[22px] md:text-[25px] leading-loose"
+                    class="text-text-blue font-dm text-[19px] md:text-[25px] leading-loose"
                   >
                     {detail.title}
                   </h3>
-                  <p class="text-base md:text-[22px] tracking-tight font-jost text-text-gray leading-[33px]">
+                  <p class="text-base md:text-[19px] tracking-tight font-jost text-text-gray leading-[28px]">
                     {detail.info}
                   </p>
                 </div>
@@ -337,7 +323,7 @@ const stats = [
       "description": "Profesjonalna tapicerka meblowa, pokrowce na głośniki, obszywanie elementów meblowych",
       "provider": {
         "@type": "Organization",
-        "name": "Wytwórczo Usługowa Spółdzielnia Pracy Jarocin",
+        "name": "DENI Danuta Smolarek",
         "address": {
           "@type": "PostalAddress",
           "addressLocality": "Jarocin",
