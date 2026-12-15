@@ -15,7 +15,7 @@ import { Picture } from "astro:assets";
 
 // Common CSS classes for reusability
 const containerClasses = "lg:max-w-[1200px] px-6 sm:px-12 xl:px-0 w-full mx-auto";
-const sectionSpacing = "pt-[72px] lg:pt-[110px]";
+const sectionSpacing = "pt-14 lg:pt-[96px]";
 
 // Services data
 const services = [
@@ -118,21 +118,21 @@ const stats = [
 
   <!-- About Section -->
   <section
-    class={`${containerClasses} pt-[70px] lg:pt-[72px]`}
-    aria-labelledby="about-heading"  
+    class="max-w-6xl mx-auto px-6 pt-12 lg:pt-16"
+    aria-labelledby="about-heading"
   >
     <h2 
       id="about-heading"
-      class="font-dm tracking-wide text-center leading-[37px] lg:leading-[54px] text-[26px] lg:text-[42px] w-full lg:max-w-[50%] pb-5 mx-auto"
+      class="font-dm tracking-wide leading-[34px] lg:leading-[40px] text-[24px] lg:text-[32px] text-text-blue pb-5"
     >
       Profesjonalna tapicerka meblowa dla Waszego biznesu
     </h2>
     
-    <p class="text-base md:text-[20px] text-center tracking-tight text-text-gray leading-[28px] lg:max-w-[60%] mx-auto">
+    <p class="text-base md:text-[17px] tracking-tight text-text-gray leading-[25px]">
       DENI Danuta Smolarek to doświadczona <strong>szwalnia usługowa</strong>, która od 2017 roku pomaga firmom z całej Polski rozwijać swój biznes dzięki profesjonalnej tapicerce meblowej. Jesteśmy Waszym niezawodnym partnerem w produkcji wysokiej jakości pokrowców, tapicerki na zamówienie oraz elementów tekstylnych, które wyróżnią Wasze produkty na rynku.
     </p>
     
-    <p class="text-base md:text-[20px] text-center tracking-tight text-text-gray leading-[28px] lg:max-w-[60%] mx-auto py-4">
+    <p class="text-base md:text-[17px] tracking-tight text-text-gray leading-[25px] mt-4">
       Współpracujemy z producentami mebli, łóżek, sof oraz firmami z branży akustycznej, oferując im przewagę konkurencyjną dzięki precyzyjnemu wykonaniu i terminowej realizacji. Nasze usługi krawieckie i produkcja tapicerki meblowej pozwalają Waszym klientom cieszyć się wyjątkową jakością i trwałością produktów.
     </p>
     
@@ -146,16 +146,16 @@ const stats = [
   >
     <h2 
       id="services-heading"
-      class="font-dm text-[26px] lg:text-[42px] leading-tight text-primary-200 mb-12 text-center"
+      class="font-dm text-[24px] lg:text-[32px] leading-tight text-primary-200 mb-8"
     >
       Zakres naszych usług
     </h2>
   
-    <div class="space-y-6">
+    <div>
       {services.map((service, index) => (
-        <article class="flex gap-6 p-6 bg-white rounded-xl shadow-md hover:shadow-lg transition-shadow duration-300">
-          <div class="flex-shrink-0 w-12 h-12 bg-primary-300 rounded-full flex items-center justify-center">
-            <span class="text-primary-200 font-dm font-bold text-lg">{index + 1}</span>
+        <article class="flex gap-6 py-6 border-b border-primary-100">
+          <div class="flex-shrink-0 w-10">
+            <span class="text-primary-500 font-dm text-xl">{index + 1}.</span>
           </div>
           <div>
             <h3 class="text-text-blue font-dm text-xl lg:text-2xl mb-3">{service.title}</h3>
@@ -171,16 +171,16 @@ const stats = [
     class={`w-full ${sectionSpacing} px-6 sm:px-12 lg:px-0 mx-auto lg:max-w-[1200px]`}
     aria-labelledby="why-choose-heading"
   >
-    <div class="w-full flex flex-col-reverse lg:flex-row justify-between gap-10 items-center">
-      <div class="flex flex-col gap-6">
+    <div class="w-full grid gap-10 lg:grid-cols-2 lg:gap-14 items-start">
+      <div class="flex flex-col gap-5 min-w-0">
         <h2 
           id="why-choose-heading"
-          class="text-[26px] text-center lg:text-left font-dm tracking-wide leading-8 md:leading-[54px] md:text-[42px] text-text-blue"
+          class="text-[24px] lg:text-[32px] font-dm tracking-wide leading-[32px] lg:leading-[40px] text-text-blue"
         >
           Dlaczego warto z nami współpracować
         </h2>
         
-        <p class="text-base md:text-[19px] lg:max-w-[85%] text-center lg:text-left tracking-tight font-jost text-text-gray leading-[28px]">
+        <p class="text-base md:text-[17px] tracking-tight font-jost text-text-gray leading-[25px]">
           Dzięki <a 
             href="/park-maszynowy" 
             class="text-primary-200 hover:text-primary-100 underline transition-colors duration-200"
@@ -198,8 +198,8 @@ const stats = [
                 <div class="w-2 h-2 bg-primary-200 rounded-full"></div>
               </div>
               <div>
-                <h3 class="font-dm text-base lg:text-2xl mb-1">{benefit.title}</h3>
-                <p class="text-base md:text-[18px] font-jost text-text-gray leading-relaxed">{benefit.description}</p>
+                <h3 class="font-dm text-lg lg:text-xl mb-1 text-text-blue">{benefit.title}</h3>
+                <p class="text-base font-jost text-text-gray leading-relaxed">{benefit.description}</p>
               </div>
             </div>
           ))}
@@ -209,7 +209,7 @@ const stats = [
         <div class="pt-4">
           <a 
             href="/kontakt" 
-            class="inline-flex items-center gap-2 bg-primary-200 hover:bg-primary-100 text-white px-8 py-4 rounded-full font-medium transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-primary-200 focus:ring-offset-2"
+            class="inline-flex items-center gap-2 bg-primary-200 hover:bg-primary-100 text-white px-7 py-3 rounded-[14px] font-medium transition-colors duration-300 focus:outline-none focus:ring-2 focus:ring-primary-200 focus:ring-offset-2"
             aria-label="Przejdź do strony kontaktowej"
           >
             Skontaktuj się z nami
@@ -220,32 +220,18 @@ const stats = [
         </div>
       </div>
       
-      <!-- Image with Stats Overlay -->
-      <div class="overflow-hidden">
-        <div class="relative">
+      <!-- Image -->
+      <div class="overflow-hidden rounded-lg w-full">
+        <div>
           <Picture 
             formats={['avif', 'webp']}
             src="/imgs/magazyn-krawiecki.webp"
             alt="Nowoczesny magazyn krawiecki - profesjonalna tapicerka meblowa"
             width={658}
             height={493}
-            class="w-full h-auto hover:scale-105 transition-transform duration-700 rounded-2xl"
+            class="w-full h-full object-cover aspect-[4/3] rounded-lg"
             loading="lazy"
           />
-          
-          <!-- Stats Overlay -->
-          <div class="absolute bottom-4 left-4 right-4">
-            <div class="bg-white/90 backdrop-blur-sm rounded-xl p-4">
-              <div class="grid grid-cols-2 gap-3">
-                {stats.map((stat) => (
-                  <div class="text-center">
-                    <div class="text-xl font-dm font-bold text-primary-200">{stat.value}</div>
-                    <div class="text-xs text-text-gray">{stat.label}</div>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </div>
         </div>
       </div>
     </div>
@@ -253,23 +239,23 @@ const stats = [
 
   <!-- How We Work Section -->
   <section 
-    class="px-6 sm:px-12 xl:px-0 w-full mt-[100px] lg:mt-[200px] min-h-screen"
+    class="px-6 sm:px-12 xl:px-0 w-full mt-[72px] lg:mt-[120px]"
     aria-labelledby="process-heading"
   >
-    <div class="w-full lg:max-w-[1200px] p-12 mx-auto lg:px-[116px] lg:py-[160px] bg-primary-300 rounded-[70px]">
+    <div class="w-full lg:max-w-[1200px] mx-auto border-t-2 border-primary-100 pt-10 lg:pt-12">
       <h2 
         id="process-heading"
-        class="font-dm tracking-wide text-center leading-[37px] lg:leading-[54px] text-[26px] lg:text-[42px] w-full capitalize lg:max-w-[50%] pb-2 mx-auto"
+        class="font-dm tracking-wide text-left leading-[34px] lg:leading-[40px] text-[24px] lg:text-[32px] text-text-blue w-full pb-3"
       >
         Jak realizujemy zamówienia
       </h2>
       
-      <p class="text-base md:text-[19px] text-center tracking-tight font-jost text-text-gray leading-[28px] lg:max-w-[60%] mx-auto">
+      <p class="text-base text-left tracking-tight font-jost text-text-gray leading-relaxed max-w-2xl">
         Nasz sprawdzony proces realizacji zamówień gwarantuje najwyższą jakość tapicerki meblowej i terminowość dostaw. Zobacz, jak profesjonalnie podchodzimy do każdego projektu.
       </p>
 
       <!-- Process Steps -->
-      <div class="pt-[70px] lg:pt-[72px] flex flex-col gap-[70px]">
+      <div class="pt-12 lg:pt-16 flex flex-col gap-12">
         {howWeWorkDetails.map((detail, index) => {
           const ImageIcon = detail.imgIcon;
           const NumberIcon = detail.numIcon;
@@ -277,7 +263,7 @@ const stats = [
           
           return (
             <article 
-              class={`flex justify-between flex-col ${isReverse ? 'lg:flex-row-reverse' : 'lg:flex-row'} gap-[50px] items-center max-w-[967px]`}
+              class={`flex w-full justify-between flex-col ${isReverse ? 'lg:flex-row-reverse' : 'lg:flex-row'} gap-8 lg:gap-12 items-center`}
               aria-labelledby={`step-${index + 1}-title`}
             >
               <img 
@@ -286,10 +272,10 @@ const stats = [
                 loading="lazy"
                 width="400"
                 height="300"
-                class="rounded-[3%_25%_3%_25%/3%_25%_3%_25%]"
+                class="w-full sm:w-[420px] shrink-0 object-cover aspect-[4/3] rounded-lg"
               />
               
-              <div class="flex flex-col gap-12 lg:gap-[58px]">
+              <div class="flex flex-col gap-5 min-w-0">
                 <div class="justify-between hidden lg:flex">
                   <ImageIcon />
                   <NumberIcon />
@@ -298,11 +284,11 @@ const stats = [
                 <div class="flex flex-col gap-3">
                   <h3 
                     id={`step-${index + 1}-title`}
-                    class="text-text-blue font-dm text-[19px] md:text-[25px] leading-loose"
+                    class="text-text-blue font-dm text-[17px] md:text-[25px] leading-loose"
                   >
                     {detail.title}
                   </h3>
-                  <p class="text-base md:text-[19px] tracking-tight font-jost text-text-gray leading-[28px]">
+                  <p class="text-base md:text-[17px] tracking-tight font-jost text-text-gray leading-[25px]">
                     {detail.info}
                   </p>
                 </div>

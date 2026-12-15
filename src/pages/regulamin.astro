@@ -72,8 +72,8 @@ const regulationSections = [
 ];
 
 // Common CSS classes
-const sectionClasses = "max-w-6xl mx-auto py-10 px-6 text-base md:text-[20px] tracking-tight text-text-gray leading-[28px]";
-const headingClasses = "text-3xl md:text-4xl font-dm text-primary-200 text-center mb-12";
+const sectionClasses = "max-w-6xl mx-auto py-8 px-6 text-base md:text-[17px] tracking-tight text-text-gray leading-[25px]";
+const headingClasses = "text-3xl md:text-4xl font-dm text-primary-200 mb-8";
 ---
 
 <MainLayout 
@@ -96,7 +96,7 @@ const headingClasses = "text-3xl md:text-4xl font-dm text-primary-200 text-cente
   <!-- Content Sections -->
   {regulationSections.map((section, index) => (
     <section 
-      class={index === 0 ? "max-w-6xl mx-auto py-20 px-6 text-base md:text-[20px] tracking-tight text-text-gray leading-[28px]" : sectionClasses}
+      class={index === 0 ? "max-w-6xl mx-auto py-12 lg:py-16 px-6 text-base md:text-[17px] tracking-tight text-text-gray leading-[25px]" : sectionClasses}
       aria-labelledby={`section-${index}-heading`}
     >
       <h2 

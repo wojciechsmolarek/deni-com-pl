@@ -75,7 +75,7 @@ const FooterLink = ({
     target?: string,
     rel?: string
 }) => {
-    const baseClasses = "tracking-tight text-base lg:text-[20px] lg:leading-[25px] font-jost text-text-" +
+    const baseClasses = "tracking-tight text-base lg:leading-6 font-jost text-text-" +
             "gray";
 
     if (isText) {
@@ -116,13 +116,13 @@ const FooterSection = ({
 }) => (
     <div className="col-span-1 flex flex-col gap-4">
         <span
-            className="text-primary-200 font-dm text-[19px] lg:text-[20px] leading-loose">
+            className="text-primary-200 font-dm text-base leading-loose">
             {
                 isContact
                     ? (
                         <a
                             href="/kontakt"
-                            className="tracking-tight inline-block text-base lg:text-[20px] lg:leading-[25px] font-jost text-text-gray hover:text-primary-200 transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-200 focus-visible:rounded-sm">
+                            className="tracking-tight inline-block text-base lg:leading-6 font-jost text-text-gray hover:text-primary-200 transition-colors duration-300 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-200 focus-visible:rounded-sm">
                             <span className="relative group">
                                 {title}
                                 <span
@@ -134,7 +134,7 @@ const FooterSection = ({
                     : (title)
             }
         </span>
-        <div className="flex flex-col gap-6">
+        <div className="flex flex-col gap-3">
             {
                 links.map((link, index) => (
                     <FooterLink
@@ -152,9 +152,9 @@ const FooterSection = ({
 
 const Footer = () => {
     return (
-        <footer className="mt-[135px] w-full" aria-label="Stopka">
+        <footer className="mt-12 lg:mt-16 w-full" aria-label="Stopka">
             <div
-                className="w-full max-w-[1200px] px-6 sm:px-12 xl:px-0 mx-auto pb-[135px] grid grid-cols-1 lg:grid-cols-5 md:grid-cols-2 gap-6">
+                className="w-full max-w-[1200px] px-6 sm:px-12 xl:px-0 mx-auto pb-10 lg:pb-12 grid grid-cols-1 lg:grid-cols-5 md:grid-cols-2 gap-6">
                 <div className="col-span-1 md:col-span-2">
                     <a
                         href="/"
@@ -163,7 +163,7 @@ const Footer = () => {
                         <Logo />
                     </a>
                     <p
-                        className="tracking-tight text-base lg:text-[20px] lg:leading-[25px] font-jost text-text-gray pt-[18px] pb-[33px]">
+                        className="tracking-tight text-base lg:leading-6 font-jost text-text-gray pt-4 pb-6">
                         Profesjonalna szwalnia tapicerki meblowej. Gwarancja jakości i terminowości. Zapraszamy do współpracy.
                     </p>
                     <div className="flex gap-5 md:gap-[54px]">

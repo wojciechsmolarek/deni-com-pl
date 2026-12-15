@@ -7,6 +7,7 @@ const Logo = () => (
     height="60"
     viewBox="0 0 162 60"
     preserveAspectRatio="xMidYMid meet"
+    className="block h-9 w-auto lg:h-10"
     fill="currentColor"
     aria-hidden="true"
     role="img"

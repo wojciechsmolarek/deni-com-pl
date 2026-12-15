@@ -9,12 +9,12 @@ const Experience = ({
 }) => {
     return (
         <div
-            className={`flex min-w-[243px] flex-col ${
+            className={`flex min-w-0 sm:min-w-[200px] lg:min-w-[243px] flex-col ${
             i === 3
                 ? ""
                 : "md:border-r"} border-primary-500 items-center justify-center gap-4]`}>
             <span
-                className="text-primary-500 text-[50px] lg:text-[85px] tracking-widest leading-[70px] font-dm lg:leading-[106.25px] ">
+                className="text-primary-500 text-[40px] lg:text-[64px] tracking-widest leading-[70px] font-dm lg:leading-[80px] ">
                 {num}
             </span>
             <p

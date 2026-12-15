@@ -33,7 +33,7 @@ const speculationRules = {
   x-data="{ open: false }"
   class="bg-white sticky top-0 z-50 shadow-[0_2px_16px_rgba(41,47,54,0.08)] transition-shadow duration-300"
 >
-  <div class="mx-auto flex max-w-[1200px] items-center justify-between px-6 sm:px-12 py-5 lg:py-6 xl:px-0">
+  <div class="mx-auto flex max-w-[1200px] items-center justify-between px-6 sm:px-12 py-3 lg:py-4 xl:px-0">
     <!-- Logo -->
     <div class="flex">
       <a
@@ -50,7 +50,7 @@ const speculationRules = {
       {menuItems.map(({ href, name }) => (
         <a
           href={href}
-          class="text-xl leading-6 font-jost text-primary-200 relative group py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-200 focus-visible:rounded-sm transition-colors"
+          class="text-lg leading-6 font-jost text-primary-200 relative group py-1 focus-visible:outline focus-visible:outline-2 focus-visible:outline-primary-200 focus-visible:rounded-sm transition-colors"
           class:list={[
             { 'font-medium': currentPath === href },
           ]}

@@ -19,7 +19,7 @@ import Button from "./button.tsx";
       name="name"
       id="name"
       autocomplete="name"
-      class="border-b w-full border-black outline-none py-3 text-base lg:text-[19px] lg:leading-[28px] tracking-tight font-jost text-text-gray"
+      class="border-b w-full border-black outline-none py-3 text-base lg:text-[17px] lg:leading-[25px] tracking-tight font-jost text-text-gray"
       placeholder="Imię i nazwisko"
       required
     />
@@ -31,7 +31,7 @@ import Button from "./button.tsx";
       name="email"
       id="email"
       autocomplete="email"
-      class="border-b w-full border-black outline-none py-3 text-base lg:text-[19px] lg:leading-[28px] tracking-tight font-jost text-text-gray"
+      class="border-b w-full border-black outline-none py-3 text-base lg:text-[17px] lg:leading-[25px] tracking-tight font-jost text-text-gray"
       placeholder="Email"
       required
     />
@@ -42,7 +42,7 @@ import Button from "./button.tsx";
       type="text"
       name="subject"
       id="subject"
-      class="border-b w-full border-black outline-none py-3 text-base lg:text-[19px] lg:leading-[28px] tracking-tight font-jost text-text-gray"
+      class="border-b w-full border-black outline-none py-3 text-base lg:text-[17px] lg:leading-[25px] tracking-tight font-jost text-text-gray"
       placeholder="Temat"
     />
   </label>
@@ -53,7 +53,7 @@ import Button from "./button.tsx";
       name="phone"
       id="phone"
       autocomplete="tel"
-      class="border-b w-full border-black outline-none py-3 text-base lg:text-[19px] lg:leading-[28px] tracking-tight font-jost text-text-gray"
+      class="border-b w-full border-black outline-none py-3 text-base lg:text-[17px] lg:leading-[25px] tracking-tight font-jost text-text-gray"
       placeholder="Telefon"
     />
   </label>
@@ -62,7 +62,7 @@ import Button from "./button.tsx";
     <textarea
       name="message"
       id="message"
-      class="border-b w-full border-black outline-none py-3 text-base lg:text-[19px] lg:leading-[28px] tracking-tight font-jost text-text-gray"
+      class="border-b w-full border-black outline-none py-3 text-base lg:text-[17px] lg:leading-[25px] tracking-tight font-jost text-text-gray"
       rows="8"
       placeholder="Wiadomość"
       required
@@ -104,21 +104,21 @@ import Button from "./button.tsx";
           let json = await response.json();
           if (response.status == 200) {
             result.innerHTML = "Dziękujemy! Wiadomość została wysłana.";
-            result.className = "col-span-2 text-center mt-2 text-base text-green-600";
+            result.className = "col-span-1 sm:col-span-2 text-center mt-2 text-base text-green-600";
           } else {
             result.innerHTML = "Wystąpił błąd: " + json.message;
-            result.className = "col-span-2 text-center mt-2 text-base text-red-600";
+            result.className = "col-span-1 sm:col-span-2 text-center mt-2 text-base text-red-600";
           }
         })
         .catch(() => {
           result.innerHTML = "Coś poszło nie tak!";
-          result.className = "col-span-2 text-center mt-2 text-base text-red-600";
+          result.className = "col-span-1 sm:col-span-2 text-center mt-2 text-base text-red-600";
         })
         .then(() => {
           form.reset();
           setTimeout(() => {
             result.innerHTML = "";
-            result.className = "col-span-2 text-center mt-2 text-base";
+            result.className = "col-span-1 sm:col-span-2 text-center mt-2 text-base";
           }, 4000);
         });
     });

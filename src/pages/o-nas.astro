@@ -3,18 +3,13 @@ import MainLayout from '../layouts/main-layout.astro';
 import StructuredData from '../components/structured-data.astro';
 import PageBanner from '../components/page-banner.astro';
 
-import QuoteText from '../components/quote.tsx';
-import Facebook from '../icons/facebook.tsx';
-import Twitter from '../icons/twitter.tsx';
-import LinkedIn from '../icons/linkedin.tsx';
-import Instagram from '../icons/instagram.tsx';
 import { Image } from "astro:assets";
 
 // Common CSS classes for reusability
 const containerClasses = "w-full px-6 sm:px-12 lg:px-0 mx-auto lg:max-w-[1200px]";
-const sectionSpacing = "pt-[72px] lg:pt-[110px]";
-const headingClasses = "text-[26px] text-center lg:text-left font-dm tracking-wide leading-8 md:leading-[54px] md:text-[42px] text-text-blue";
-const textClasses = "text-base md:text-[19px] text-center lg:text-left tracking-tight font-jost text-text-gray leading-[28px]";
+const sectionSpacing = "pt-14 lg:pt-[96px]";
+const headingClasses = "text-[22px] text-center lg:text-left font-dm tracking-wide leading-8 md:leading-[40px] md:text-[36px] text-text-blue";
+const textClasses = "text-base md:text-[17px] text-center lg:text-left tracking-tight font-jost text-text-gray leading-[25px]";
 
 // Content sections data for better maintainability
 const contentSections = [
@@ -41,33 +36,11 @@ const contentSections = [
       height: 377
     },
     layout: "reverse",
-    gap: "gap-24",
+    gap: "gap-12",
     textMaxWidth: "lg:max-w-[95%]"
   }
 ];
 
-// Social media links data
-const socialLinks = [
-  { component: Facebook, href: "/", label: "Facebook" },
-  { component: Twitter, href: "/", label: "Twitter" },
-  { component: LinkedIn, href: "/", label: "LinkedIn" },
-  { component: Instagram, href: "/", label: "Instagram" }
-];
-
-// Team member data
-const teamMember = {
-  name: "Nattasha Julie",
-  position: "Design, Australia",
-  phone: "+1 (378) 400-1234",
-  email: "julie@email.com"
-};
-
-// Team images data
-const teamImages = [
-  { src: "/person1.png", alt: "Członek zespołu 1" },
-  { src: "/person2.png", alt: "Członek zespołu 2" },
-  { src: "/person3.png", alt: "Członek zespołu 3" }
-];
 ---
 
 <MainLayout 
@@ -86,16 +59,15 @@ const teamImages = [
     breadcrumbText="O nas"
   />
 
-  <!-- Quote Section -->
-  <section 
-    class="w-full px-6 sm:px-12 lg:px-0 pt-[72px] lg:pt-[140px] lg:max-w-[1200px] mx-auto flex items-center justify-center"
-    aria-label="Cytat firmowy"
+  <!-- Intro -->
+  <section
+    class={`${containerClasses} pt-12 lg:pt-16`}
+    aria-labelledby="intro-heading"
   >
-    <QuoteText 
-      text="Nasze doświadczenie to gwarancja jakości każdego zamówienia." 
-      name="DENI Danuta Smolarek"
-      client:load
-    />
+    <p class="text-sm tracking-[0.18em] uppercase text-text-gray pb-3">Szwalnia usługowa · Jarocin</p>
+    <h2 id="intro-heading" class="font-dm tracking-wide leading-[34px] lg:leading-[42px] text-[24px] lg:text-[32px] text-text-blue max-w-3xl">
+      Nasze doświadczenie to gwarancja jakości każdego zamówienia
+    </h2>
   </section>
 
   <!-- Content Sections -->
@@ -131,97 +103,5 @@ const teamImages = [
     </section>
   ))}
 
-  <!-- Team Section -->
-   {/* 
-  <section 
-    class="w-full py-[100px] lg:py-[185px] mt-[173px] px-6 sm:px-12 lg:px-0 mx-auto bg-primary-300"
-    aria-labelledby="team-title"
-  >
-    <div class="w-full flex flex-col gap-10 lg:max-w-[1200px] mx-auto">
-      <h2 
-        id="team-title"
-        class="font-dm tracking-wide text-center leading-[37px] lg:leading-[54px] text-[26px] lg:text-[42px] w-full lg:max-w-[50%] pb-9 mx-auto"
-      >
-        Nasz zespół
-      </h2>
-      
-      <div 
-        class="flex w-full overflow-x-scroll gap-4 flex-row no-scrollbar"
-        role="region"
-        aria-label="Galeria zespołu"
-      >
-        <!-- First Team Image -->
-        <img 
-          src={teamImages[0].src} 
-          alt={teamImages[0].alt}
-          class="flex-shrink-0"
-          loading="lazy"
-          width="284"
-          height="400"
-        />
-        
-        <!-- Second Team Image -->
-        <img 
-          src={teamImages[1].src} 
-          alt={teamImages[1].alt}
-          class="flex-shrink-0"
-          loading="lazy"
-          width="284"
-          height="400"
-        />
-        
-        <!-- Team Member Card -->
-        <article class="flex flex-col gap-10 w-full justify-between py-[70px] px-7 bg-white min-w-[284px] items-center rounded-[32px]">
-          <div class="flex flex-col tracking-tight leading-9 text-center">
-            <span class="text-primary-200 text-lg lg:text-[25px] font-dm">{teamMember.name}</span>
-            <span class="text-text-gray-200 text-base lg:text-lg font-jost">{teamMember.position}</span>
-          </div>
-          
-          <!-- Social Links -->
-          <div class="flex gap-6" role="list" aria-label="Media społecznościowe">
-            {socialLinks.map((social) => (
-              <a 
-                href={social.href}
-                class="hover:scale-110 transition-transform duration-200 focus:outline-none focus:ring-2 focus:ring-primary-200 focus:ring-offset-2 rounded-sm"
-                aria-label={`Odwiedź nasz profil na ${social.label}`}
-                role="listitem"
-              >
-                <social.component />
-              </a>
-            ))}
-          </div>
-          
-          <!-- Contact Info -->
-          <div class="flex flex-col tracking-tight leading-9 text-center">
-            <a 
-              href={`tel:${teamMember.phone.replace(/\s/g, '').replace(/[()]/g, '')}`}
-              class="text-text-gray-200 text-base lg:text-lg font-jost hover:text-primary-200 transition-colors duration-200"
-              aria-label={`Zadzwoń pod numer ${teamMember.phone}`}
-            >
-              {teamMember.phone}
-            </a>
-            <a 
-              href={`mailto:${teamMember.email}`}
-              class="text-text-gray-200 text-base lg:text-lg font-jost hover:text-primary-200 transition-colors duration-200"
-              aria-label={`Wyślij email na adres ${teamMember.email}`}
-            >
-              {teamMember.email}
-            </a>
-          </div>
-        </article>
-        
-        <!-- Third Team Image -->
-        <img 
-          src={teamImages[2].src} 
-          alt={teamImages[2].alt}
-          class="flex-shrink-0"
-          loading="lazy"
-          width="284"
-          height="400"
-        />
-      </div>
-    </div>
-  </section>
-  */}
 
 </MainLayout>

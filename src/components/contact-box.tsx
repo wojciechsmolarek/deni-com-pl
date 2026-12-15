@@ -4,10 +4,10 @@ import Phone from "../icons/phone.tsx";
 const ContactInfo = () => {
     return (
         <div
-            className="w-full max-w-[480px] mx-auto bg-primary-300 rounded-[36px] shadow-lg px-6 py-10 sm:px-8 sm:py-12 flex flex-col gap-8">
-            <div className="mb-2 flex flex-col items-center">
+            className="w-full max-w-[480px] mx-auto bg-primary-300 border-t-4 border-primary-100 px-6 py-8 sm:px-8 flex flex-col gap-8">
+            <div className="mb-2 flex flex-col items-start">
                 <h2
-                    className="text-[28px] font-dm text-primary-200 text-center tracking-wide leading-tight">
+                    className="text-2xl font-dm text-primary-200 tracking-wide leading-tight">
                     Dane kontaktowe
                 </h2>
             </div>

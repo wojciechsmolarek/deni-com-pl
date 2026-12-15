@@ -18,10 +18,7 @@ const Button = (props : ButtonProps) => {
         onClick
     } = props;
 
-    const defaultStyles = "rounded-[18px] flex items-center justify-center gap-[9px] w-fit text-base lg:t" +
-            "ext-lg font-semibold leading-snug tracking-tight px-10 py-5 md:px-[54px] md:py" +
-            "-[26px] focus-visible:outline focus-visible:outline-2 focus-visible:outline-of" +
-            "fset-2 transition-colors duration-300";
+    const defaultStyles = "rounded-[14px] flex items-center justify-center gap-2 w-fit text-base font-semibold leading-snug tracking-tight px-7 py-3 md:px-9 md:py-3.5 focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 transition-colors duration-300";
 
     let bgClass = "";
     let textColor = "text-white";
